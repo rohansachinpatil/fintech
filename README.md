@@ -27,3 +27,7 @@ The production site is generated in `dist/`. Vercel is configured to install wit
 - `/demos/funding-04/` — Blue horizon
 
 Demo forms are presentation prototypes and do not transmit or store submitted details. The Style 04 artwork is served from `public/style-04-payment-waves.png`.
+
+## Live Demo
+
+[Open the live application](https://fintech-livid-five.vercel.app)
